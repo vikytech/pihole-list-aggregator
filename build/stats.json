@@ -124,13 +124,13 @@
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 1928047,
+      "downloaded_bytes": 1934147,
       "error": null,
-      "exact_entries_seen": 61437,
+      "exact_entries_seen": 61854,
       "ignored_entries": 0,
       "status": "ok",
       "unique_abp_entries": 0,
-      "unique_exact_entries": 61435,
+      "unique_exact_entries": 61852,
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt"
     },
     {
@@ -145,52 +145,52 @@
       "url": "https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt"
     },
     {
-      "abp_entries_seen": 64041,
-      "downloaded_bytes": 1450461,
+      "abp_entries_seen": 64272,
+      "downloaded_bytes": 1435332,
       "error": null,
       "exact_entries_seen": 0,
       "ignored_entries": 0,
       "status": "ok",
-      "unique_abp_entries": 64041,
+      "unique_abp_entries": 64272,
       "unique_exact_entries": 0,
       "url": "https://small.oisd.nl"
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 5183134,
+      "downloaded_bytes": 5192592,
       "error": null,
       "exact_entries_seen": 0,
-      "ignored_entries": 234502,
+      "ignored_entries": 234969,
       "status": "ok",
       "unique_abp_entries": 0,
       "unique_exact_entries": 0,
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.txt"
     },
     {
-      "abp_entries_seen": 234502,
-      "downloaded_bytes": 5417621,
+      "abp_entries_seen": 234969,
+      "downloaded_bytes": 5427546,
       "error": null,
       "exact_entries_seen": 0,
       "ignored_entries": 0,
       "status": "ok",
-      "unique_abp_entries": 234502,
+      "unique_abp_entries": 234969,
       "unique_exact_entries": 0,
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt"
     },
     {
       "abp_entries_seen": 1,
-      "downloaded_bytes": 46764644,
+      "downloaded_bytes": 46814059,
       "error": null,
-      "exact_entries_seen": 2247945,
+      "exact_entries_seen": 2249965,
       "ignored_entries": 0,
       "status": "ok",
       "unique_abp_entries": 1,
-      "unique_exact_entries": 2247945,
+      "unique_exact_entries": 2249965,
       "url": "https://raw.githubusercontent.com/r0xd4n3t/pihole-adblock-lists/main/pihole_adlists.txt"
     }
   ],
   "successful_sources": 17,
-  "total_unique_entries": 2535434,
-  "unique_abp_rules": 280009,
-  "unique_exact_domains": 2255425
+  "total_unique_entries": 2535569,
+  "unique_abp_rules": 278120,
+  "unique_exact_domains": 2257449
 }
