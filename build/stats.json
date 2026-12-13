@@ -1,5 +1,5 @@
 {
-  "failed_sources": 0,
+  "failed_sources": 1,
   "sources": [
     {
       "abp_entries_seen": 47484,
@@ -124,73 +124,73 @@
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 1929538,
+      "downloaded_bytes": 1877810,
       "error": null,
-      "exact_entries_seen": 61922,
+      "exact_entries_seen": 60421,
       "ignored_entries": 0,
       "status": "ok",
       "unique_abp_entries": 0,
-      "unique_exact_entries": 61920,
+      "unique_exact_entries": 60419,
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt"
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 491628,
+      "downloaded_bytes": 490791,
       "error": null,
-      "exact_entries_seen": 15159,
+      "exact_entries_seen": 15123,
       "ignored_entries": 0,
       "status": "ok",
       "unique_abp_entries": 0,
-      "unique_exact_entries": 15159,
+      "unique_exact_entries": 15123,
       "url": "https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt"
     },
     {
-      "abp_entries_seen": 64488,
-      "downloaded_bytes": 1440146,
+      "abp_entries_seen": 64718,
+      "downloaded_bytes": 1445388,
       "error": null,
       "exact_entries_seen": 0,
       "ignored_entries": 0,
       "status": "ok",
-      "unique_abp_entries": 64488,
+      "unique_abp_entries": 64718,
       "unique_exact_entries": 0,
       "url": "https://small.oisd.nl"
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 5162262,
+      "downloaded_bytes": 5166661,
       "error": null,
       "exact_entries_seen": 0,
-      "ignored_entries": 233628,
+      "ignored_entries": 233808,
       "status": "ok",
       "unique_abp_entries": 0,
       "unique_exact_entries": 0,
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.txt"
     },
     {
-      "abp_entries_seen": 233628,
-      "downloaded_bytes": 5395875,
+      "abp_entries_seen": 233808,
+      "downloaded_bytes": 5400454,
       "error": null,
       "exact_entries_seen": 0,
       "ignored_entries": 0,
       "status": "ok",
-      "unique_abp_entries": 233628,
+      "unique_abp_entries": 233808,
       "unique_exact_entries": 0,
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt"
     },
     {
-      "abp_entries_seen": 1,
-      "downloaded_bytes": 46521674,
-      "error": null,
-      "exact_entries_seen": 2240097,
+      "abp_entries_seen": 0,
+      "downloaded_bytes": 0,
+      "error": "ConnectionResetError: [Errno 104] Connection reset by peer",
+      "exact_entries_seen": 0,
       "ignored_entries": 0,
-      "status": "ok",
-      "unique_abp_entries": 1,
-      "unique_exact_entries": 2240097,
+      "status": "failed",
+      "unique_abp_entries": 0,
+      "unique_exact_entries": 0,
       "url": "https://raw.githubusercontent.com/r0xd4n3t/pihole-adblock-lists/main/pihole_adlists.txt"
     }
   ],
-  "successful_sources": 17,
-  "total_unique_entries": 2524514,
-  "unique_abp_rules": 276928,
-  "unique_exact_domains": 2247586
+  "successful_sources": 16,
+  "total_unique_entries": 447016,
+  "unique_abp_rules": 277153,
+  "unique_exact_domains": 169863
 }
