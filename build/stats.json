@@ -124,13 +124,13 @@
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 1910021,
+      "downloaded_bytes": 1910125,
       "error": null,
-      "exact_entries_seen": 61688,
+      "exact_entries_seen": 61695,
       "ignored_entries": 0,
       "status": "ok",
       "unique_abp_entries": 0,
-      "unique_exact_entries": 61686,
+      "unique_exact_entries": 61693,
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt"
     },
     {
@@ -145,35 +145,35 @@
       "url": "https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt"
     },
     {
-      "abp_entries_seen": 68633,
-      "downloaded_bytes": 1543730,
+      "abp_entries_seen": 68842,
+      "downloaded_bytes": 1548502,
       "error": null,
       "exact_entries_seen": 0,
       "ignored_entries": 0,
       "status": "ok",
-      "unique_abp_entries": 68633,
+      "unique_abp_entries": 68842,
       "unique_exact_entries": 0,
       "url": "https://small.oisd.nl"
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 5277076,
+      "downloaded_bytes": 5247387,
       "error": null,
       "exact_entries_seen": 0,
-      "ignored_entries": 238408,
+      "ignored_entries": 237068,
       "status": "ok",
       "unique_abp_entries": 0,
       "unique_exact_entries": 0,
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.txt"
     },
     {
-      "abp_entries_seen": 238408,
-      "downloaded_bytes": 5515469,
+      "abp_entries_seen": 237068,
+      "downloaded_bytes": 5484440,
       "error": null,
       "exact_entries_seen": 0,
       "ignored_entries": 0,
       "status": "ok",
-      "unique_abp_entries": 238408,
+      "unique_abp_entries": 237068,
       "unique_exact_entries": 0,
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt"
     },
@@ -190,7 +190,7 @@
     }
   ],
   "successful_sources": 17,
-  "total_unique_entries": 2530728,
-  "unique_abp_rules": 280298,
-  "unique_exact_domains": 2250430
+  "total_unique_entries": 2529823,
+  "unique_abp_rules": 278998,
+  "unique_exact_domains": 2250825
 }
