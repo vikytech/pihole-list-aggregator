@@ -47,13 +47,13 @@
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 2739162,
+      "downloaded_bytes": 2768677,
       "error": null,
-      "exact_entries_seen": 90755,
+      "exact_entries_seen": 91975,
       "ignored_entries": 0,
       "status": "ok",
       "unique_abp_entries": 0,
-      "unique_exact_entries": 90755,
+      "unique_exact_entries": 91975,
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts"
     },
     {
@@ -124,13 +124,13 @@
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 1923597,
+      "downloaded_bytes": 1878405,
       "error": null,
-      "exact_entries_seen": 62315,
+      "exact_entries_seen": 60957,
       "ignored_entries": 0,
       "status": "ok",
       "unique_abp_entries": 0,
-      "unique_exact_entries": 62313,
+      "unique_exact_entries": 60955,
       "url": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt"
     },
     {
@@ -145,52 +145,52 @@
       "url": "https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt"
     },
     {
-      "abp_entries_seen": 69343,
-      "downloaded_bytes": 1559782,
+      "abp_entries_seen": 69234,
+      "downloaded_bytes": 1557181,
       "error": null,
       "exact_entries_seen": 0,
       "ignored_entries": 0,
       "status": "ok",
-      "unique_abp_entries": 69343,
+      "unique_abp_entries": 69234,
       "unique_exact_entries": 0,
       "url": "https://small.oisd.nl"
     },
     {
       "abp_entries_seen": 0,
-      "downloaded_bytes": 5239377,
+      "downloaded_bytes": 5236872,
       "error": null,
       "exact_entries_seen": 0,
-      "ignored_entries": 236660,
+      "ignored_entries": 236496,
       "status": "ok",
       "unique_abp_entries": 0,
       "unique_exact_entries": 0,
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.txt"
     },
     {
-      "abp_entries_seen": 236660,
-      "downloaded_bytes": 5476022,
+      "abp_entries_seen": 236496,
+      "downloaded_bytes": 5473353,
       "error": null,
       "exact_entries_seen": 0,
       "ignored_entries": 0,
       "status": "ok",
-      "unique_abp_entries": 236660,
+      "unique_abp_entries": 236496,
       "unique_exact_entries": 0,
       "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt"
     },
     {
       "abp_entries_seen": 1,
-      "downloaded_bytes": 46533079,
+      "downloaded_bytes": 46610879,
       "error": null,
-      "exact_entries_seen": 2240103,
+      "exact_entries_seen": 2244160,
       "ignored_entries": 0,
       "status": "ok",
       "unique_abp_entries": 1,
-      "unique_exact_entries": 2240103,
+      "unique_exact_entries": 2244160,
       "url": "https://raw.githubusercontent.com/r0xd4n3t/pihole-adblock-lists/main/pihole_adlists.txt"
     }
   ],
   "successful_sources": 17,
-  "total_unique_entries": 2529034,
-  "unique_abp_rules": 278675,
-  "unique_exact_domains": 2250359
+  "total_unique_entries": 2530668,
+  "unique_abp_rules": 278561,
+  "unique_exact_domains": 2252107
 }
